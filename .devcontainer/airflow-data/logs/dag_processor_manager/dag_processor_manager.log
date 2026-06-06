@@ -1,0 +1,1393 @@
+[2026-05-25T20:00:08.064+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-25T20:00:08.066+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-25T20:00:08.067+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-25T20:00:08.072+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:00:08.077+0000] {manager.py:741} INFO - There are 0 files in /opt/airflow/dags
+[2026-05-25T20:05:08.516+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:05:08.520+0000] {manager.py:741} INFO - There are 0 files in /opt/airflow/dags
+[2026-05-25T20:07:29.407+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-25T20:20:29.513+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-25T20:20:29.514+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-25T20:20:29.515+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-25T20:20:29.515+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:20:29.523+0000] {manager.py:741} INFO - There are 0 files in /opt/airflow/dags
+[2026-05-25T20:20:53.449+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-25T20:23:12.849+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-25T20:23:12.850+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-25T20:23:12.851+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-25T20:23:12.852+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:23:12.855+0000] {manager.py:741} INFO - There are 0 files in /opt/airflow/dags
+[2026-05-25T20:25:55.767+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-25T20:26:22.388+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-25T20:26:22.389+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-25T20:26:22.390+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-25T20:26:22.390+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:26:22.415+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-25T20:26:22.548+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    166  0.05s             0           0
+================================================================================
+[2026-05-25T20:26:52.851+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    171  0.01s             1           0  0.20s           2026-05-25T20:26:22
+================================================================================
+[2026-05-25T20:27:23.204+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    178  0.00s             1           0  0.10s           2026-05-25T20:26:52
+================================================================================
+[2026-05-25T20:27:53.570+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    183  0.00s             1           0  0.29s           2026-05-25T20:27:23
+================================================================================
+[2026-05-25T20:28:23.894+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    188  0.01s             1           0  0.11s           2026-05-25T20:27:53
+================================================================================
+[2026-05-25T20:28:54.268+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    193  0.00s             1           0  0.11s           2026-05-25T20:28:23
+================================================================================
+[2026-05-25T20:29:24.579+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    198  0.00s             1           0  0.11s           2026-05-25T20:28:54
+================================================================================
+[2026-05-25T20:29:54.946+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    203  0.00s             1           0  0.12s           2026-05-25T20:29:24
+================================================================================
+[2026-05-25T20:30:25.267+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    208  0.01s             1           0  0.11s           2026-05-25T20:29:55
+================================================================================
+[2026-05-25T20:30:55.635+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    213  0.00s             1           0  0.21s           2026-05-25T20:30:25
+================================================================================
+[2026-05-25T20:31:22.452+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:31:22.471+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-25T20:31:26.555+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    218  0.00s             1           0  0.10s           2026-05-25T20:30:55
+================================================================================
+[2026-05-25T20:31:56.643+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-25T20:31:26
+================================================================================
+[2026-05-25T20:32:18.834+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-25T20:32:47.782+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-25T20:32:47.784+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-25T20:32:47.785+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-25T20:32:47.785+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:32:47.809+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-25T20:32:47.977+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.06s             0           0
+================================================================================
+[2026-05-25T20:33:18.273+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    225  0.01s             1           0  0.19s           2026-05-25T20:32:48
+================================================================================
+[2026-05-25T20:33:48.617+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    230  0.00s             1           0  0.27s           2026-05-25T20:33:18
+================================================================================
+[2026-05-25T20:34:18.895+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    235  0.01s             1           0  0.10s           2026-05-25T20:33:48
+================================================================================
+[2026-05-25T20:34:49.232+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    240  0.00s             1           0  0.11s           2026-05-25T20:34:18
+================================================================================
+[2026-05-25T20:35:19.525+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    245  0.00s             1           0  0.10s           2026-05-25T20:34:49
+================================================================================
+[2026-05-25T20:35:26.569+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-25T20:35:53.868+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-25T20:35:53.869+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-25T20:35:53.870+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-25T20:35:53.870+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:35:53.893+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-25T20:35:54.007+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.05s             0           0
+================================================================================
+[2026-05-25T20:36:24.435+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    214  0.00s             1           0  0.19s           2026-05-25T20:35:54
+================================================================================
+[2026-05-25T20:36:54.707+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.52s           2026-05-25T20:36:24
+================================================================================
+[2026-05-25T20:37:25.414+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    235  0.00s             1           0  0.09s           2026-05-25T20:36:55
+================================================================================
+[2026-05-25T20:37:52.110+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-25T20:38:20.383+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-25T20:38:20.384+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-25T20:38:20.385+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-25T20:38:20.386+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:38:20.404+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-25T20:38:20.533+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.06s             0           0
+================================================================================
+[2026-05-25T20:38:50.811+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    172  0.01s             1           0  0.19s           2026-05-25T20:38:20
+================================================================================
+[2026-05-25T20:39:21.284+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    231  0.00s             1           0  0.46s           2026-05-25T20:38:51
+================================================================================
+[2026-05-25T20:39:51.612+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    236  0.01s             1           0  0.18s           2026-05-25T20:39:21
+================================================================================
+[2026-05-25T20:40:22.043+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    241  0.00s             1           0  0.24s           2026-05-25T20:39:51
+================================================================================
+[2026-05-25T20:40:52.384+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    246  0.00s             1           0  0.11s           2026-05-25T20:40:22
+================================================================================
+[2026-05-25T20:41:22.690+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    251  0.00s             1           0  0.11s           2026-05-25T20:40:52
+================================================================================
+[2026-05-25T20:41:53.031+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    256  0.00s             1           0  0.09s           2026-05-25T20:41:22
+================================================================================
+[2026-05-25T20:42:23.746+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    261  0.00s             1           0  0.09s           2026-05-25T20:41:53
+================================================================================
+[2026-05-25T20:42:53.871+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    266  0.00s             1           0  0.10s           2026-05-25T20:42:23
+================================================================================
+[2026-05-25T20:43:21.141+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-25T20:43:21.158+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-25T20:43:24.198+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    335  0.00s             1           0  0.11s           2026-05-25T20:42:53
+================================================================================
+[2026-05-25T20:43:24.965+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-26T09:47:46.242+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-26T09:47:46.243+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-26T09:47:46.244+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-26T09:47:46.245+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T09:47:46.271+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T09:47:46.405+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.06s             0           0
+================================================================================
+[2026-05-26T09:48:15.566+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.21s           2026-05-26T09:47:46
+================================================================================
+[2026-05-26T09:48:44.913+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.24s           2026-05-26T09:48:16
+================================================================================
+[2026-05-26T09:49:14.231+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:48:47
+================================================================================
+[2026-05-26T09:49:43.430+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:49:17
+================================================================================
+[2026-05-26T09:50:12.711+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:49:47
+================================================================================
+[2026-05-26T09:50:41.960+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T09:50:17
+================================================================================
+[2026-05-26T09:51:11.231+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.12s           2026-05-26T09:50:48
+================================================================================
+[2026-05-26T09:51:40.760+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.12s           2026-05-26T09:51:18
+================================================================================
+[2026-05-26T09:52:10.021+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:51:48
+================================================================================
+[2026-05-26T09:52:39.306+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:52:19
+================================================================================
+[2026-05-26T09:52:46.346+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T09:52:46.361+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T09:53:09.344+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T09:52:50
+================================================================================
+[2026-05-26T09:53:37.958+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.12s           2026-05-26T09:53:20
+================================================================================
+[2026-05-26T09:54:07.236+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T09:53:51
+================================================================================
+[2026-05-26T09:54:36.463+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T09:54:21
+================================================================================
+[2026-05-26T09:55:05.668+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.12s           2026-05-26T09:54:51
+================================================================================
+[2026-05-26T09:55:34.863+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:55:21
+================================================================================
+[2026-05-26T09:56:04.174+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T09:55:52
+================================================================================
+[2026-05-26T09:56:33.386+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:56:22
+================================================================================
+[2026-05-26T09:57:02.623+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:56:52
+================================================================================
+[2026-05-26T09:57:31.881+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T09:57:22
+================================================================================
+[2026-05-26T09:57:46.947+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T09:57:46.963+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T09:58:01.088+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-05-26T09:57:53
+================================================================================
+[2026-05-26T09:58:30.850+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-05-26T09:58:27
+================================================================================
+[2026-05-26T09:59:00.232+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T09:58:59
+================================================================================
+[2026-05-26T09:59:29.309+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    427  0.00s             1           0  0.17s           2026-05-26T09:59:27
+================================================================================
+[2026-05-26T09:59:58.607+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T09:59:30
+================================================================================
+[2026-05-26T10:00:10.600+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-26T10:57:26.433+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-26T10:57:26.434+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-26T10:57:26.434+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-26T10:57:26.435+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T10:57:26.462+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T10:57:26.615+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.07s             0           0
+================================================================================
+[2026-05-26T10:57:55.499+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.21s           2026-05-26T10:57:26
+================================================================================
+[2026-05-26T10:58:24.566+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.37s           2026-05-26T10:57:57
+================================================================================
+[2026-05-26T10:58:53.447+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T10:58:28
+================================================================================
+[2026-05-26T10:59:22.367+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-05-26T10:58:58
+================================================================================
+[2026-05-26T11:01:31.679+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-26T11:01:31.680+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-26T11:01:31.680+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-26T11:01:31.681+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T11:01:31.696+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T11:01:31.793+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    166  0.04s             0           0
+================================================================================
+[2026-05-26T11:01:47.511+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-26T11:02:50.896+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-26T11:02:50.897+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-26T11:02:50.898+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-26T11:02:50.898+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T11:02:50.919+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T11:02:51.055+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    166  0.06s             0           0
+================================================================================
+[2026-05-26T11:03:19.876+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.45s           2026-05-26T11:02:51
+================================================================================
+[2026-05-26T11:03:48.767+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T11:03:22
+================================================================================
+[2026-05-26T11:04:17.649+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T11:03:52
+================================================================================
+[2026-05-26T11:04:46.555+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.25s           2026-05-26T11:04:23
+================================================================================
+[2026-05-26T11:05:15.438+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-05-26T11:04:54
+================================================================================
+[2026-05-26T11:05:44.325+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:05:25
+================================================================================
+[2026-05-26T11:06:13.226+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-05-26T11:05:56
+================================================================================
+[2026-05-26T11:06:42.172+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:06:27
+================================================================================
+[2026-05-26T11:07:11.073+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:06:58
+================================================================================
+[2026-05-26T11:07:40.716+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:07:29
+================================================================================
+[2026-05-26T11:07:51.397+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T11:07:51.413+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T11:08:08.944+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:07:59
+================================================================================
+[2026-05-26T11:08:37.822+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:08:30
+================================================================================
+[2026-05-26T11:09:06.747+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T11:09:00
+================================================================================
+[2026-05-26T11:09:35.614+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T11:09:31
+================================================================================
+[2026-05-26T11:10:04.536+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:10:02
+================================================================================
+[2026-05-26T11:10:33.394+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    294  0.01s             1           0  0.10s           2026-05-26T11:10:02
+================================================================================
+[2026-05-26T11:10:41.744+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-26T11:11:12.054+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-26T11:11:12.055+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-26T11:11:12.056+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-26T11:11:12.056+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T11:11:12.077+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T11:11:12.203+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.06s             0           0
+================================================================================
+[2026-05-26T11:11:40.215+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.41s           2026-05-26T11:11:12
+================================================================================
+[2026-05-26T11:12:10.643+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-05-26T11:11:42
+================================================================================
+[2026-05-26T11:12:40.094+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T11:12:12
+================================================================================
+[2026-05-26T11:13:09.822+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T11:12:43
+================================================================================
+[2026-05-26T11:13:39.531+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.12s           2026-05-26T11:13:13
+================================================================================
+[2026-05-26T11:14:09.290+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T11:13:44
+================================================================================
+[2026-05-26T11:14:38.871+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T11:14:15
+================================================================================
+[2026-05-26T11:14:55.876+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-26T11:15:25.530+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-26T11:15:25.531+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-26T11:15:25.532+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-26T11:15:25.532+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T11:15:25.553+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T11:15:25.682+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    166  0.05s             0           0
+================================================================================
+[2026-05-26T11:15:54.730+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.42s           2026-05-26T11:15:26
+================================================================================
+[2026-05-26T11:16:23.949+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-05-26T11:15:56
+================================================================================
+[2026-05-26T11:16:53.652+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.19s           2026-05-26T11:16:27
+================================================================================
+[2026-05-26T11:17:22.312+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.26s           2026-05-26T11:16:57
+================================================================================
+[2026-05-26T11:17:52.258+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.19s           2026-05-26T11:17:28
+================================================================================
+[2026-05-26T11:18:20.714+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T11:17:59
+================================================================================
+[2026-05-26T11:18:49.855+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T11:18:29
+================================================================================
+[2026-05-26T11:19:19.699+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T11:19:00
+================================================================================
+[2026-05-26T11:19:48.931+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T11:19:30
+================================================================================
+[2026-05-26T11:20:17.380+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T11:20:00
+================================================================================
+[2026-05-26T11:20:26.454+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T11:20:26.470+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T11:20:46.376+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:20:31
+================================================================================
+[2026-05-26T11:21:15.417+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:21:02
+================================================================================
+[2026-05-26T11:22:11.679+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-26T11:22:11.681+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-26T11:22:11.681+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-26T11:22:11.683+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T11:22:11.729+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T11:22:11.908+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.09s             0           0
+================================================================================
+[2026-05-26T11:22:40.972+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.25s           2026-05-26T11:22:12
+================================================================================
+[2026-05-26T11:23:10.170+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.25s           2026-05-26T11:22:42
+================================================================================
+[2026-05-26T11:23:39.434+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:23:12
+================================================================================
+[2026-05-26T11:24:08.566+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.12s           2026-05-26T11:23:43
+================================================================================
+[2026-05-26T11:24:37.759+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.15s           2026-05-26T11:24:13
+================================================================================
+[2026-05-26T11:25:06.895+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.14s           2026-05-26T11:24:43
+================================================================================
+[2026-05-26T11:25:35.856+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.15s           2026-05-26T11:25:14
+================================================================================
+[2026-05-26T11:26:04.991+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:25:45
+================================================================================
+[2026-05-26T11:26:34.766+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T11:26:15
+================================================================================
+[2026-05-26T11:26:35.085+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-26T14:24:38.240+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-05-26T14:24:38.241+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-05-26T14:24:38.242+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-26T14:24:38.243+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T14:24:38.259+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T14:24:38.362+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.04s             0           0
+================================================================================
+[2026-05-26T14:25:07.860+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.16s           2026-05-26T14:24:38
+================================================================================
+[2026-05-26T14:25:37.423+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.44s           2026-05-26T14:25:09
+================================================================================
+[2026-05-26T14:26:06.853+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T14:25:39
+================================================================================
+[2026-05-26T14:26:36.224+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.23s           2026-05-26T14:26:10
+================================================================================
+[2026-05-26T14:27:05.411+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.14s           2026-05-26T14:26:40
+================================================================================
+[2026-05-26T14:27:34.689+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.09s           2026-05-26T14:27:10
+================================================================================
+[2026-05-26T14:28:03.831+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.23s           2026-05-26T14:27:40
+================================================================================
+[2026-05-26T14:28:33.374+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-05-26T14:28:11
+================================================================================
+[2026-05-26T14:29:02.598+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T14:28:41
+================================================================================
+[2026-05-26T14:29:31.844+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.11s           2026-05-26T14:29:11
+================================================================================
+[2026-05-26T14:29:38.892+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-05-26T14:29:38.912+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-26T14:30:01.041+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T14:29:41
+================================================================================
+[2026-05-26T14:30:30.322+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.10s           2026-05-26T14:30:12
+================================================================================
+[2026-05-26T14:30:40.293+0000] {manager.py:451} INFO - Exiting gracefully upon receiving signal 15
+[2026-06-06T10:16:40.267+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-06-06T10:16:40.268+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-06-06T10:16:40.269+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-06-06T10:16:40.269+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-06-06T10:16:40.289+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-06-06T10:16:40.406+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.06s             0           0
+================================================================================
+[2026-06-06T10:17:10.581+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.24s           2026-06-06T10:16:40
+================================================================================
+[2026-06-06T10:17:40.987+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.31s           2026-06-06T10:17:11
+================================================================================
+[2026-06-06T10:18:11.500+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    182  0.00s             1           0  0.18s           2026-06-06T10:17:41
+================================================================================
+[2026-06-06T10:18:41.706+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    187  0.00s             1           0  0.12s           2026-06-06T10:18:11
+================================================================================
+[2026-06-06T10:19:11.992+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    192  0.01s             1           0  0.13s           2026-06-06T10:18:41
+================================================================================
+[2026-06-06T10:19:42.203+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    197  0.01s             1           0  0.15s           2026-06-06T10:19:12
+================================================================================
+[2026-06-06T10:20:30.088+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-06-06T10:20:30.089+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-06-06T10:20:30.089+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-06-06T10:20:30.090+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-06-06T10:20:30.111+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-06-06T10:20:30.220+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.05s             0           0
+================================================================================
+[2026-06-06T10:21:00.420+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    172  0.01s             1           0  0.16s           2026-06-06T10:20:30
+================================================================================
+[2026-06-06T10:21:30.671+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.34s           2026-06-06T10:21:00
+================================================================================
+[2026-06-06T10:22:01.233+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    182  0.01s             1           0  0.13s           2026-06-06T10:21:31
+================================================================================
+[2026-06-06T10:22:31.301+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.18s           2026-06-06T10:22:01
+================================================================================
+[2026-06-06T10:23:01.406+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.27s           2026-06-06T10:22:31
+================================================================================
+[2026-06-06T10:23:31.374+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.19s           2026-06-06T10:23:02
+================================================================================
+[2026-06-06T10:24:01.549+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.13s           2026-06-06T10:23:33
+================================================================================
+[2026-06-06T10:24:31.912+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.21s           2026-06-06T10:24:03
+================================================================================
+[2026-06-06T10:25:02.150+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.18s           2026-06-06T10:24:34
+================================================================================
+[2026-06-06T10:26:03.909+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-06-06T10:26:03.910+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-06-06T10:26:03.914+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-06-06T10:26:03.915+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-06-06T10:26:03.949+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-06-06T10:26:04.168+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/recommendation_pipeline.py    167  0.10s             0           0
+================================================================================
+[2026-06-06T10:26:34.393+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    172  0.00s             1           0  0.29s           2026-06-06T10:26:04
+================================================================================
+[2026-06-06T10:27:05.231+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    177  0.01s             1           0  0.36s           2026-06-06T10:26:34
+================================================================================
+[2026-06-06T10:27:35.367+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py                           1           0  0.15s           2026-06-06T10:27:05
+================================================================================
+[2026-06-06T10:28:05.751+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    187  0.01s             1           0  0.17s           2026-06-06T10:27:35
+================================================================================
+[2026-06-06T10:28:36.004+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    192  0.00s             1           0  0.13s           2026-06-06T10:28:05
+================================================================================
+[2026-06-06T10:29:06.297+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    197  0.00s             1           0  0.13s           2026-06-06T10:28:36
+================================================================================
+[2026-06-06T10:29:36.602+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    202  0.00s             1           0  0.12s           2026-06-06T10:29:06
+================================================================================
+[2026-06-06T10:30:06.942+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    207  0.01s             1           0  0.14s           2026-06-06T10:29:36
+================================================================================
+[2026-06-06T10:30:37.305+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    212  0.01s             1           0  0.17s           2026-06-06T10:30:07
+================================================================================
+[2026-06-06T10:31:04.469+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-06-06T10:31:04.489+0000] {manager.py:741} INFO - There are 1 files in /opt/airflow/dags
+[2026-06-06T10:31:07.527+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    217  0.00s             1           0  0.14s           2026-06-06T10:30:37
+================================================================================
+[2026-06-06T10:31:37.836+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    222  0.00s             1           0  0.14s           2026-06-06T10:31:07
+================================================================================
+[2026-06-06T10:32:08.214+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    227  0.00s             1           0  0.13s           2026-06-06T10:31:37
+================================================================================
+[2026-06-06T10:32:38.535+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    232  0.00s             1           0  0.11s           2026-06-06T10:32:08
+================================================================================
+[2026-06-06T10:33:08.915+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    237  0.00s             1           0  0.13s           2026-06-06T10:32:38
+================================================================================
+[2026-06-06T10:33:39.337+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/recommendation_pipeline.py    242  0.01s             1           0  0.12s           2026-06-06T10:33:09
+================================================================================

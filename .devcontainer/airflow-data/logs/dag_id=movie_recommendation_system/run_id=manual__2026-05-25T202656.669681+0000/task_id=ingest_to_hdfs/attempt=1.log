@@ -1,0 +1,52 @@
+[2026-05-25T20:26:57.341+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: movie_recommendation_system.ingest_to_hdfs manual__2026-05-25T20:26:56.669681+00:00 [queued]>
+[2026-05-25T20:26:57.357+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: movie_recommendation_system.ingest_to_hdfs manual__2026-05-25T20:26:56.669681+00:00 [queued]>
+[2026-05-25T20:26:57.359+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-05-25T20:26:57.382+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): ingest_to_hdfs> on 2026-05-25 20:26:56.669681+00:00
+[2026-05-25T20:26:57.389+0000] {standard_task_runner.py:60} INFO - Started process 177 to run task
+[2026-05-25T20:26:57.394+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'movie_recommendation_system', 'ingest_to_hdfs', 'manual__2026-05-25T20:26:56.669681+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/recommendation_pipeline.py', '--cfg-path', '/tmp/tmp4bchhne7']
+[2026-05-25T20:26:57.399+0000] {standard_task_runner.py:88} INFO - Job 5: Subtask ingest_to_hdfs
+[2026-05-25T20:26:57.472+0000] {task_command.py:423} INFO - Running <TaskInstance: movie_recommendation_system.ingest_to_hdfs manual__2026-05-25T20:26:56.669681+00:00 [running]> on host 7d0012e031bd
+[2026-05-25T20:26:57.517+0000] {abstractoperator.py:707} ERROR - Exception rendering Jinja template for task 'ingest_to_hdfs', field 'bash_command'. Template: 'bash /workspace/scripts/ingest_raw_to_hdfs.sh'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/abstractoperator.py", line 699, in _do_render_template_fields
+    rendered_content = self.render_template(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 171, in render_template
+    template = jinja_env.get_template(value)
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/environment.py", line 1010, in get_template
+    return self._load_template(name, globals)
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/environment.py", line 969, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 125, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:26:57.519+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2334, in _run_raw_task
+    self._execute_task_with_callbacks(context, test_mode, session=session)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2465, in _execute_task_with_callbacks
+    task_orig = self.render_templates(context=context)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 2877, in render_templates
+    original_task.render_template_fields(context)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 1241, in render_template_fields
+    self._do_render_template_fields(self, self.template_fields, context, jinja_env, set())
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/utils/session.py", line 79, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/abstractoperator.py", line 699, in _do_render_template_fields
+    rendered_content = self.render_template(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 171, in render_template
+    template = jinja_env.get_template(value)
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/environment.py", line 1010, in get_template
+    return self._load_template(name, globals)
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/environment.py", line 969, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 125, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:26:57.529+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=movie_recommendation_system, task_id=ingest_to_hdfs, execution_date=20260525T202656, start_date=20260525T202657, end_date=20260525T202657
+[2026-05-25T20:26:57.542+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 5 for task ingest_to_hdfs (bash /workspace/scripts/ingest_raw_to_hdfs.sh; 177)
+[2026-05-25T20:26:57.574+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-05-25T20:26:57.597+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

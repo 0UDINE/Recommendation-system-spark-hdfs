@@ -1,0 +1,231 @@
+[2026-06-06T10:16:40.375+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:16:40.377+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:16:40.379+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:16:40.379+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:16:40.456+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:16:40.519+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:16:40.519+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:16:40.542+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:16:40.542+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:16:40.571+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.201 seconds
+[2026-06-06T10:17:10.798+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:17:10.800+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:17:10.801+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:17:10.801+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:17:10.835+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:17:11.031+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:17:11.031+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:17:11.045+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:17:11.045+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:17:11.068+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.274 seconds
+[2026-06-06T10:17:41.342+0000] {processor.py:161} INFO - Started process (PID=177) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:17:41.345+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:17:41.348+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:17:41.347+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:17:41.380+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:17:41.435+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:17:41.435+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:17:41.452+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:17:41.452+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:17:41.477+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.143 seconds
+[2026-06-06T10:18:11.520+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:18:11.521+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:18:11.522+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:18:11.521+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:18:11.541+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:18:11.567+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:18:11.567+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:18:11.579+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:18:11.579+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:18:11.601+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.085 seconds
+[2026-06-06T10:18:41.729+0000] {processor.py:161} INFO - Started process (PID=187) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:18:41.730+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:18:41.731+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:18:41.731+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:18:41.755+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:18:41.787+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:18:41.787+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:18:41.799+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:18:41.799+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:18:41.823+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.098 seconds
+[2026-06-06T10:19:12.011+0000] {processor.py:161} INFO - Started process (PID=192) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:19:12.012+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:19:12.013+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:19:12.013+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:19:12.044+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:19:12.084+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:19:12.083+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:19:12.100+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:19:12.100+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:19:12.125+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.118 seconds
+[2026-06-06T10:19:42.221+0000] {processor.py:161} INFO - Started process (PID=197) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:19:42.223+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:19:42.224+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:19:42.223+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:19:42.245+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:19:42.285+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:19:42.285+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:19:42.301+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:19:42.300+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:19:42.331+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.113 seconds
+[2026-06-06T10:20:30.200+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:20:30.201+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:20:30.202+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:20:30.202+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:20:30.238+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:20:30.271+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:20:30.271+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:20:30.286+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:20:30.286+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:20:30.313+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.117 seconds
+[2026-06-06T10:21:00.447+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:21:00.448+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:21:00.450+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:21:00.449+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:21:00.483+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:21:00.707+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:21:00.707+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:21:00.719+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:21:00.719+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:21:00.747+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.307 seconds
+[2026-06-06T10:21:30.950+0000] {processor.py:161} INFO - Started process (PID=177) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:21:30.951+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:21:30.952+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:21:30.952+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:21:30.973+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:21:31.005+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:21:31.005+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:21:31.020+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:21:31.020+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:21:31.050+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.105 seconds
+[2026-06-06T10:22:01.256+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:22:01.257+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:22:01.259+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:22:01.258+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:22:01.302+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:22:01.341+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:22:01.340+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:22:01.362+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:22:01.362+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:22:01.390+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.138 seconds
+[2026-06-06T10:22:31.503+0000] {processor.py:161} INFO - Started process (PID=187) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:22:31.508+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:22:31.511+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:22:31.510+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:22:31.578+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:22:31.643+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:22:31.642+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:22:31.672+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:22:31.671+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:22:31.707+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.219 seconds
+[2026-06-06T10:23:02.469+0000] {processor.py:161} INFO - Started process (PID=192) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:23:02.472+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:23:02.473+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:23:02.473+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:23:02.508+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:23:02.553+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:23:02.553+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:23:02.569+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:23:02.568+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:23:02.604+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.139 seconds
+[2026-06-06T10:23:33.413+0000] {processor.py:161} INFO - Started process (PID=197) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:23:33.415+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:23:33.416+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:23:33.416+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:23:33.438+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:23:33.472+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:23:33.472+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:23:33.484+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:23:33.484+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:23:33.506+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.097 seconds
+[2026-06-06T10:24:03.614+0000] {processor.py:161} INFO - Started process (PID=253) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:24:03.615+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:24:03.617+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:24:03.617+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:24:03.658+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:24:03.700+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:24:03.699+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:24:03.719+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:24:03.719+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:24:03.775+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.167 seconds
+[2026-06-06T10:24:33.965+0000] {processor.py:161} INFO - Started process (PID=258) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:24:33.967+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:24:33.968+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:24:33.968+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:24:34.000+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:24:34.049+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:24:34.048+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:24:34.068+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:24:34.068+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:24:34.106+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.146 seconds
+[2026-06-06T10:25:04.434+0000] {processor.py:161} INFO - Started process (PID=263) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:25:04.438+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:25:04.440+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:25:04.439+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:25:04.635+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:25:04.909+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:25:04.908+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:25:04.996+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:25:04.986+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:25:05.160+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.737 seconds
+[2026-06-06T10:26:04.114+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:26:04.117+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:26:04.120+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:26:04.119+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:26:04.187+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:26:04.253+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:26:04.252+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:26:04.285+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:26:04.284+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:26:04.335+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.229 seconds
+[2026-06-06T10:26:34.412+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:26:34.413+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:26:34.415+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:26:34.414+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:26:34.445+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:26:34.693+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:26:34.692+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:26:34.710+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:26:34.710+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:26:34.736+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.329 seconds
+[2026-06-06T10:27:05.257+0000] {processor.py:161} INFO - Started process (PID=177) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:27:05.258+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:27:05.259+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:27:05.259+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:27:05.290+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:27:05.320+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:27:05.320+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:27:05.338+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:27:05.337+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:27:05.361+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.107 seconds
+[2026-06-06T10:27:35.557+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:27:35.559+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:27:35.561+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:27:35.561+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:27:35.594+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:27:35.631+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:27:35.631+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:27:35.644+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:27:35.644+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:27:35.671+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.120 seconds
+[2026-06-06T10:28:05.772+0000] {processor.py:161} INFO - Started process (PID=187) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:28:05.774+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:28:05.775+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:28:05.775+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:28:05.804+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:28:05.832+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:28:05.832+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:28:05.842+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:28:05.842+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:28:05.863+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.094 seconds
+[2026-06-06T10:28:36.025+0000] {processor.py:161} INFO - Started process (PID=192) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:28:36.026+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:28:36.027+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:28:36.027+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:28:36.055+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:28:36.085+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:28:36.085+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:28:36.098+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:28:36.098+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:28:36.124+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.104 seconds
+[2026-06-06T10:29:06.313+0000] {processor.py:161} INFO - Started process (PID=197) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:29:06.315+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:29:06.316+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:29:06.316+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:29:06.344+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:29:06.373+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:29:06.373+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:29:06.385+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:29:06.385+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:29:06.404+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.094 seconds
+[2026-06-06T10:29:36.630+0000] {processor.py:161} INFO - Started process (PID=202) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:29:36.631+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:29:36.632+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:29:36.632+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:29:36.666+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:29:36.696+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:29:36.696+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:29:36.709+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:29:36.708+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:29:36.728+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.102 seconds
+[2026-06-06T10:30:06.975+0000] {processor.py:161} INFO - Started process (PID=207) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:30:06.977+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:30:06.979+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:30:06.978+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:30:07.014+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:30:07.054+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:30:07.053+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:30:07.070+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:30:07.069+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:30:07.091+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.126 seconds
+[2026-06-06T10:30:37.331+0000] {processor.py:161} INFO - Started process (PID=212) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:30:37.332+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:30:37.333+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:30:37.333+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:30:37.358+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:30:37.388+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:30:37.388+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:30:37.404+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:30:37.404+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:30:37.432+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.114 seconds
+[2026-06-06T10:31:07.544+0000] {processor.py:161} INFO - Started process (PID=217) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:31:07.545+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:31:07.546+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:31:07.546+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:31:07.569+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:31:07.609+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:31:07.609+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:31:07.623+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:31:07.623+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:31:07.654+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.113 seconds
+[2026-06-06T10:31:37.852+0000] {processor.py:161} INFO - Started process (PID=222) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:31:37.853+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:31:37.854+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:31:37.854+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:31:37.884+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:31:37.915+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:31:37.915+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:31:37.928+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:31:37.928+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:31:37.946+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.097 seconds
+[2026-06-06T10:32:08.230+0000] {processor.py:161} INFO - Started process (PID=227) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:32:08.231+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:32:08.232+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:32:08.232+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:32:08.250+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:32:08.277+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:32:08.277+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:32:08.288+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:32:08.288+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:32:08.310+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.083 seconds
+[2026-06-06T10:32:38.549+0000] {processor.py:161} INFO - Started process (PID=232) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:32:38.550+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:32:38.551+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:32:38.551+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:32:38.570+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:32:38.605+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:32:38.605+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:32:38.620+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:32:38.620+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:32:38.647+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.100 seconds
+[2026-06-06T10:33:08.930+0000] {processor.py:161} INFO - Started process (PID=237) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:33:08.931+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:33:08.933+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:33:08.932+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:33:08.953+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:33:08.983+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:33:08.983+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:33:08.997+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:33:08.996+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:33:09.018+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.091 seconds
+[2026-06-06T10:33:39.362+0000] {processor.py:161} INFO - Started process (PID=242) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:33:39.364+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-06-06T10:33:39.365+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:33:39.365+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:33:39.402+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-06-06T10:33:39.448+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:33:39.447+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-06-06T10:33:39.482+0000] {logging_mixin.py:188} INFO - [2026-06-06T10:33:39.482+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-06-06T10:33:39.517+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.159 seconds

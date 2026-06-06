@@ -1,0 +1,329 @@
+[2026-05-25T20:26:22.517+0000] {processor.py:161} INFO - Started process (PID=166) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:26:22.518+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:26:22.520+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:26:22.519+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:26:22.565+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:26:22.564+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:26:22.585+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:26:22.627+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:26:22.627+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:26:22.645+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:26:22.645+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:26:22.676+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.164 seconds
+[2026-05-25T20:26:52.863+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:26:52.864+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:26:52.865+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:26:52.865+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:26:52.882+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:26:52.882+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:26:52.887+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:26:52.902+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:26:52.901+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:26:52.912+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:26:52.912+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:26:52.939+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.079 seconds
+[2026-05-25T20:27:23.217+0000] {processor.py:161} INFO - Started process (PID=178) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:27:23.218+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:27:23.219+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:27:23.218+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:27:23.239+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:27:23.238+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:27:23.245+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:27:23.443+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:27:23.443+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:27:23.452+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:27:23.451+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:27:23.477+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.264 seconds
+[2026-05-25T20:27:53.585+0000] {processor.py:161} INFO - Started process (PID=183) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:27:53.586+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:27:53.587+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:27:53.587+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:27:53.606+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:27:53.605+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:27:53.610+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:27:53.638+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:27:53.638+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:27:53.649+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:27:53.649+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:27:53.666+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.085 seconds
+[2026-05-25T20:28:23.913+0000] {processor.py:161} INFO - Started process (PID=188) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:28:23.914+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:28:23.915+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:28:23.914+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:28:23.933+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:28:23.932+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:28:23.936+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:28:23.963+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:28:23.963+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:28:23.973+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:28:23.972+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:28:23.988+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.079 seconds
+[2026-05-25T20:28:54.281+0000] {processor.py:161} INFO - Started process (PID=193) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:28:54.282+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:28:54.283+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:28:54.283+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:28:54.300+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:28:54.299+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:28:54.305+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:28:54.339+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:28:54.339+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:28:54.351+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:28:54.351+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:28:54.368+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.089 seconds
+[2026-05-25T20:29:24.595+0000] {processor.py:161} INFO - Started process (PID=198) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:29:24.601+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:29:24.603+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:29:24.602+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:29:24.627+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:29:24.626+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:29:24.631+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:29:24.658+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:29:24.657+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:29:24.670+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:29:24.670+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:29:24.687+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.096 seconds
+[2026-05-25T20:29:54.958+0000] {processor.py:161} INFO - Started process (PID=203) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:29:54.958+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:29:54.959+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:29:54.959+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:29:54.975+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:29:54.975+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:29:54.979+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:29:55.005+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:29:55.005+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:29:55.017+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:29:55.016+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:29:55.040+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.085 seconds
+[2026-05-25T20:30:25.319+0000] {processor.py:161} INFO - Started process (PID=208) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:30:25.323+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:30:25.327+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:30:25.327+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:30:25.351+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:30:25.350+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:30:25.359+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:30:25.400+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:30:25.400+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:30:25.433+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:30:25.432+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:30:25.463+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.150 seconds
+[2026-05-25T20:30:55.646+0000] {processor.py:161} INFO - Started process (PID=213) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:30:55.647+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:30:55.648+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:30:55.647+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:30:55.663+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:30:55.662+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:30:55.667+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:30:55.693+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:30:55.693+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:30:55.704+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:30:55.703+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:30:55.726+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.083 seconds
+[2026-05-25T20:31:26.565+0000] {processor.py:161} INFO - Started process (PID=218) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:31:26.566+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:31:26.567+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:31:26.566+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:31:26.581+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:31:26.581+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:31:26.585+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:31:26.613+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:31:26.613+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:31:26.625+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:31:26.625+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:31:26.646+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.084 seconds
+[2026-05-25T20:31:56.753+0000] {processor.py:161} INFO - Started process (PID=223) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:31:56.754+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:31:56.755+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:31:56.755+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:31:56.771+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:31:56.771+0000] {templater.py:95} ERROR - Failed to resolve template field 'bash_command'
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/template/templater.py", line 93, in resolve_template_files
+    setattr(self, field, env.loader.get_source(env, content)[0])  # type: ignore
+  File "/home/airflow/.local/lib/python3.8/site-packages/jinja2/loaders.py", line 204, in get_source
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: bash /workspace/scripts/ingest_raw_to_hdfs.sh
+[2026-05-25T20:31:56.775+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:31:56.798+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:31:56.798+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:31:56.807+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:31:56.807+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:31:56.831+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.081 seconds
+[2026-05-25T20:32:16.024+0000] {processor.py:161} INFO - Started process (PID=228) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:32:16.025+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:32:16.026+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:32:16.026+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:32:16.056+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:32:16.143+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:32:16.142+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:32:16.151+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:32:16.151+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:32:16.171+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.151 seconds
+[2026-05-25T20:32:47.943+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:32:47.945+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:32:47.947+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:32:47.946+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:32:47.997+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:32:48.042+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:32:48.042+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:32:48.062+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:32:48.062+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:32:48.091+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.153 seconds
+[2026-05-25T20:33:18.298+0000] {processor.py:161} INFO - Started process (PID=225) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:33:18.299+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:33:18.301+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:33:18.300+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:33:18.327+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:33:18.499+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:33:18.499+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:33:18.507+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:33:18.507+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:33:18.528+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.235 seconds
+[2026-05-25T20:33:48.632+0000] {processor.py:161} INFO - Started process (PID=230) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:33:48.633+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:33:48.634+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:33:48.634+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:33:48.650+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:33:48.678+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:33:48.678+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:33:48.692+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:33:48.692+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:33:48.708+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.079 seconds
+[2026-05-25T20:34:18.911+0000] {processor.py:161} INFO - Started process (PID=235) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:34:18.912+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:34:18.913+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:34:18.913+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:34:18.930+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:34:18.961+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:34:18.960+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:34:18.971+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:34:18.971+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:34:18.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.083 seconds
+[2026-05-25T20:34:49.244+0000] {processor.py:161} INFO - Started process (PID=240) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:34:49.245+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:34:49.246+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:34:49.246+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:34:49.260+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:34:49.285+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:34:49.285+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:34:49.297+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:34:49.297+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:34:49.318+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.077 seconds
+[2026-05-25T20:35:19.538+0000] {processor.py:161} INFO - Started process (PID=245) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:35:19.539+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:35:19.540+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:35:19.540+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:35:19.556+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:35:19.581+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:35:19.581+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:35:19.591+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:35:19.591+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:35:19.607+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.072 seconds
+[2026-05-25T20:35:53.979+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:35:53.981+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:35:53.982+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:35:53.982+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:35:54.022+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:35:54.056+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:35:54.055+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:35:54.088+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:35:54.087+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:35:54.124+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.148 seconds
+[2026-05-25T20:36:24.456+0000] {processor.py:161} INFO - Started process (PID=214) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:36:24.458+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:36:24.459+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:36:24.459+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:36:24.489+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:36:24.847+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:36:24.845+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:36:24.876+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:36:24.875+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:36:24.932+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.481 seconds
+[2026-05-25T20:36:55.149+0000] {processor.py:161} INFO - Started process (PID=230) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:36:55.150+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:36:55.151+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:36:55.150+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:36:55.165+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:36:55.188+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:36:55.188+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:36:55.200+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:36:55.200+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:36:55.221+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.075 seconds
+[2026-05-25T20:37:25.426+0000] {processor.py:161} INFO - Started process (PID=235) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:37:25.427+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:37:25.428+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:37:25.427+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:37:25.441+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:37:25.465+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:37:25.464+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:37:25.473+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:37:25.473+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:37:25.495+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.072 seconds
+[2026-05-25T20:37:47.671+0000] {processor.py:161} INFO - Started process (PID=240) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:37:47.672+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:37:47.673+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:37:47.673+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:37:47.695+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:37:47.778+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:37:47.778+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:37:47.788+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:37:47.788+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:37:47.814+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.146 seconds
+[2026-05-25T20:38:20.500+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:38:20.502+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:38:20.504+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:38:20.503+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:38:20.552+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:38:20.599+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:38:20.599+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:38:20.617+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:38:20.616+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:38:20.647+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.151 seconds
+[2026-05-25T20:38:50.829+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:38:50.831+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:38:50.832+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:38:50.832+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:38:50.861+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:38:51.208+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:38:51.208+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:38:51.225+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:38:51.224+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:38:51.251+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.427 seconds
+[2026-05-25T20:39:21.308+0000] {processor.py:161} INFO - Started process (PID=231) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:39:21.309+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:39:21.311+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:39:21.310+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:39:21.340+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:39:21.383+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:39:21.383+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:39:21.410+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:39:21.410+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:39:21.438+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.137 seconds
+[2026-05-25T20:39:51.664+0000] {processor.py:161} INFO - Started process (PID=236) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:39:51.666+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:39:51.668+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:39:51.667+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:39:51.717+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:39:51.781+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:39:51.781+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:39:51.802+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:39:51.802+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:39:51.831+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.188 seconds
+[2026-05-25T20:40:22.055+0000] {processor.py:161} INFO - Started process (PID=241) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:40:22.056+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:40:22.057+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:40:22.056+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:40:22.074+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:40:22.103+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:40:22.103+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:40:22.115+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:40:22.115+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:40:22.138+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.086 seconds
+[2026-05-25T20:40:52.398+0000] {processor.py:161} INFO - Started process (PID=246) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:40:52.399+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:40:52.400+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:40:52.400+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:40:52.419+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:40:52.448+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:40:52.447+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:40:52.459+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:40:52.459+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:40:52.477+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.083 seconds
+[2026-05-25T20:41:22.701+0000] {processor.py:161} INFO - Started process (PID=251) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:41:22.702+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:41:22.702+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:41:22.702+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:41:22.716+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:41:22.741+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:41:22.741+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:41:22.750+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:41:22.750+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:41:22.766+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.068 seconds
+[2026-05-25T20:41:53.041+0000] {processor.py:161} INFO - Started process (PID=256) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:41:53.042+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:41:53.043+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:41:53.043+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:41:53.056+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:41:53.077+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:41:53.077+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:41:53.088+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:41:53.088+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:41:53.106+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.067 seconds
+[2026-05-25T20:42:23.758+0000] {processor.py:161} INFO - Started process (PID=261) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:42:23.759+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:42:23.760+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:42:23.760+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:42:23.776+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:42:23.799+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:42:23.799+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:42:23.809+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:42:23.809+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:42:23.829+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.073 seconds
+[2026-05-25T20:42:53.885+0000] {processor.py:161} INFO - Started process (PID=266) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:42:53.886+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:42:53.887+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:42:53.887+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:42:53.905+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:42:53.931+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:42:53.930+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:42:53.943+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:42:53.943+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:42:53.966+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.083 seconds
+[2026-05-25T20:43:24.216+0000] {processor.py:161} INFO - Started process (PID=335) to work on /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:43:24.218+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/recommendation_pipeline.py for tasks to queue
+[2026-05-25T20:43:24.219+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:43:24.219+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:43:24.237+0000] {processor.py:840} INFO - DAG(s) 'movie_recommendation_system' retrieved from /opt/airflow/dags/recommendation_pipeline.py
+[2026-05-25T20:43:24.269+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:43:24.268+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-05-25T20:43:24.281+0000] {logging_mixin.py:188} INFO - [2026-05-25T20:43:24.281+0000] {dag.py:3823} INFO - Setting next_dagrun for movie_recommendation_system to None, run_after=None
+[2026-05-25T20:43:24.311+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/recommendation_pipeline.py took 0.099 seconds

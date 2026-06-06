@@ -1,0 +1,28 @@
+[2026-05-26T11:15:59.038+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: movie_recommendation_system.ingest_to_hdfs manual__2026-05-26T11:15:57.887476+00:00 [queued]>
+[2026-05-26T11:15:59.046+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: movie_recommendation_system.ingest_to_hdfs manual__2026-05-26T11:15:57.887476+00:00 [queued]>
+[2026-05-26T11:15:59.047+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-05-26T11:15:59.060+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): ingest_to_hdfs> on 2026-05-26 11:15:57.887476+00:00
+[2026-05-26T11:15:59.064+0000] {standard_task_runner.py:60} INFO - Started process 177 to run task
+[2026-05-26T11:15:59.068+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'movie_recommendation_system', 'ingest_to_hdfs', 'manual__2026-05-26T11:15:57.887476+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/recommendation_pipeline.py', '--cfg-path', '/tmp/tmpkqvkope0']
+[2026-05-26T11:15:59.071+0000] {standard_task_runner.py:88} INFO - Job 2: Subtask ingest_to_hdfs
+[2026-05-26T11:15:59.140+0000] {task_command.py:423} INFO - Running <TaskInstance: movie_recommendation_system.ingest_to_hdfs manual__2026-05-26T11:15:57.887476+00:00 [running]> on host cd2e2ec4abd1
+[2026-05-26T11:15:59.218+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='oussama' AIRFLOW_CTX_DAG_ID='movie_recommendation_system' AIRFLOW_CTX_TASK_ID='ingest_to_hdfs' AIRFLOW_CTX_EXECUTION_DATE='2026-05-26T11:15:57.887476+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-26T11:15:57.887476+00:00'
+[2026-05-26T11:15:59.219+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-05-26T11:15:59.220+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'bash /workspace/scripts/ingest_raw_to_hdfs.sh ']
+[2026-05-26T11:15:59.229+0000] {subprocess.py:86} INFO - Output:
+[2026-05-26T11:15:59.242+0000] {subprocess.py:93} INFO - /workspace/scripts/ingest_raw_to_hdfs.sh: line 5: cd: .devcontainer: No such file or directory
+[2026-05-26T11:15:59.242+0000] {subprocess.py:93} INFO - Creating HDFS directories...
+[2026-05-26T11:16:00.827+0000] {subprocess.py:93} INFO - Uploading datasets to HDFS...
+[2026-05-26T11:16:01.941+0000] {subprocess.py:93} INFO - 2026-05-26 11:16:01,939 INFO sasl.SaslDataTransferClient: SASL encryption trust check: localHostTrusted = false, remoteHostTrusted = false
+[2026-05-26T11:16:04.081+0000] {subprocess.py:93} INFO - 2026-05-26 11:16:04,079 INFO sasl.SaslDataTransferClient: SASL encryption trust check: localHostTrusted = false, remoteHostTrusted = false
+[2026-05-26T11:16:06.766+0000] {subprocess.py:93} INFO - 2026-05-26 11:16:06,764 INFO sasl.SaslDataTransferClient: SASL encryption trust check: localHostTrusted = false, remoteHostTrusted = false
+[2026-05-26T11:16:07.324+0000] {subprocess.py:93} INFO - Listing uploaded files...
+[2026-05-26T11:16:08.578+0000] {subprocess.py:93} INFO - Found 3 items
+[2026-05-26T11:16:08.580+0000] {subprocess.py:93} INFO - -rw-r--r--   1 root supergroup     171331 2026-05-26 11:16 /data/raw/movies.dat
+[2026-05-26T11:16:08.581+0000] {subprocess.py:93} INFO - -rw-r--r--   1 root supergroup   24594166 2026-05-26 11:16 /data/raw/ratings.dat
+[2026-05-26T11:16:08.582+0000] {subprocess.py:93} INFO - -rw-r--r--   1 root supergroup     134410 2026-05-26 11:16 /data/raw/users.dat
+[2026-05-26T11:16:09.032+0000] {subprocess.py:93} INFO - Ingestion complete.
+[2026-05-26T11:16:09.033+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-05-26T11:16:09.060+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=movie_recommendation_system, task_id=ingest_to_hdfs, execution_date=20260526T111557, start_date=20260526T111559, end_date=20260526T111609
+[2026-05-26T11:16:09.075+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-05-26T11:16:09.097+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
